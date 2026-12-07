@@ -58,6 +58,10 @@ Evaluaties en spelersfoto's (sinds 1.2.0) blijven ook op je eigen computer. Ze g
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
 
+### 1.2.2 — 7 december 2026
+
+- **Rechtgezet:** het scoreblad van een evaluatie staat in nette kolommen. Links en rechts zijn een kleine L en R, en de scores en de toelichting beginnen in elke groep op dezelfde plek.
+
 ### 1.2.1 — 7 december 2026
 
 De spelerskaart krijgt je eigen opmaak.
