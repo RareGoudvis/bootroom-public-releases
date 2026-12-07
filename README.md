@@ -58,6 +58,12 @@ Evaluaties en spelersfoto's (sinds 1.2.0) blijven ook op je eigen computer. Ze g
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
 
+### 1.2.1 — 7 december 2026
+
+De spelerskaart krijgt je eigen opmaak.
+
+- **Nieuw:** in *Opmaak van de kaart* (tab *Kaart* van een evaluatie) geef je de rugnummers je eigen namen op de kaart (bv. *CAM*, *ST*), zet je links onderaan een rij sterren met een zelfgekozen naam, hernoem je de sterren rechts en kies je een groot logo zonder clubnaam. Dat geldt voor elke kaart in de app.
+
 ### 1.2.0 — 7 december 2026
 
 Evaluaties met een rapport en een spelerskaart.
