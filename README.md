@@ -31,7 +31,7 @@ Als er een nieuwere versie is, zegt de app het zelf: bovenaan verschijnt een bal
 
 ## Waar staat je werk
 
-Standaard staat alles in `Documenten\Bootroom`. Je oefeningen, tags, leerplannen en coachingswoorden staan daar gedeeld. Sinds 0.9 heeft elke ploeg een eigen map onder `ploegen\<ploeg>\`, met haar wedstrijdplannen, analyses, borden en affiches. Een ploeg die je verwijdert, gaat naar `ploegen\_prullenbak` en is dus niet weg.
+Standaard staat alles in `Documenten\Bootroom`. Je oefeningen, tags, leerplannen en coachingswoorden staan daar gedeeld. Sinds 0.9 heeft elke ploeg een eigen map onder `ploegen\<ploeg>\`, met haar wedstrijdplannen, analyses, borden en affiches. Sinds 1.2 staan daar ook de evaluaties (`evaluaties`) en de spelersfoto's (`fotos`). Een ploeg die je verwijdert, gaat naar `ploegen\_prullenbak` en is dus niet weg.
 
 De bestanden zijn gewone, leesbare tekstbestanden (JSON). Je kan ze dus altijd terugvinden en kopiëren.
 
@@ -48,6 +48,8 @@ Bootroom bewaart alles lokaal. Er is geen account, geen telemetrie en geen stati
 
 Het enige wat de app via het internet doet, is vragen of er een nieuwere versie is: een gewone, anonieme GET naar `https://api.github.com/repos/RareGoudvis/rg-coaching-releases/releases`. Daarbij verstuurt hij niets over jou: geen versienummer, geen gebruiker, geen gegevens.
 
+Evaluaties en spelersfoto's (sinds 1.2.0) blijven ook op je eigen computer. Ze gaan alleen naar buiten als jij een rapport of kaart exporteert en doorstuurt.
+
 **Bootroom Mobile** (sinds 1.1.0) staat op `https://raregoudvis.github.io/bootroom/`. Kies je *Naar gsm…*, dan maakt Bootroom op je eigen computer een link waarin het plan zelf zit, na de `#`. Een browser stuurt dat deel nooit naar een server: de website krijgt geen enkele naam of plan te zien, en wat je op je gsm doet (wissels, doelpunten) blijft op die gsm. In een link staan alleen voornamen.
 
 **Waarom een aparte repo?** De broncode van de app staat in een privérepo. Een app kan de nieuwste versie alleen zonder aanmelding opvragen als de uitgaven publiek staan, dus staan de installers hier, in een aparte publieke repo zonder broncode.
@@ -55,6 +57,14 @@ Het enige wat de app via het internet doet, is vragen of er een nieuwere versie 
 ## Wijzigingen
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
+
+### 1.2.0 — 7 december 2026
+
+Evaluaties met een rapport en een spelerskaart.
+
+- **Nieuw:** in *Ploeg → Evaluaties* evalueer je je spelers per ronde: scores per onderdeel (op /5, /10 of /100), posities, sterke punten, werkpunten en feedback. Daaruit maak je een A4-rapport als pdf en een spelerskaart als png, met 41 thema's of je eigen achtergrond. Je exporteert ze per speler of voor de hele ploeg in één keer.
+- **Nieuw:** bij elke speler een foto, geboortedatum en voorkeursvoet.
+- **Nieuw:** langs de lijn houdt Bootroom Mobile de minuut van elk doelpunt bij en toont het een tabel van de doelpunten. Het oog toont het veld na de volgende wissel, en meerdere wissels bevestig je in één venster.
 
 ### 1.1.1 — 29 november 2026
 
