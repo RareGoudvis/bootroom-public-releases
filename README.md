@@ -58,6 +58,14 @@ Evaluaties en spelersfoto's (sinds 1.2.0) blijven ook op je eigen computer. Ze g
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
 
+### 1.3.0 — 12 december 2026
+
+Je seizoenskalender als afbeelding voor de groepschat, en meer vrijheid in het evaluatierapport.
+
+- **Nieuw:** *Kalender als afbeelding* in de Matchplanner, met vier sjablonen (Klassiek, Matchday, Minimaal, Tegenstanders), wedstrijden van meerdere ploegen, kolommen, kleurcodes, beurtrol en voorinstellingen. Bewaren kan als PNG of JPEG.
+- **Nieuw:** wedstrijden in de kalender krijgen een niveau, een soort en een competitie, met een standaardniveau per tegenstander.
+- **Nieuw:** in het evaluatierapport een strook *Boven*, blokken links en rechts op dezelfde hoogte, het advies als eigen blok, criteria die alleen voor keepers (of andere spelers) gelden, drie stijlen voor de kop, en clubkleuren uit je logo.
+
 ### 1.2.3 — 7 december 2026
 
 Alle opties van een evaluatieronde in één venster.
