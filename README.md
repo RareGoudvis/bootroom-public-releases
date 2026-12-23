@@ -1,6 +1,6 @@
-# Bootroom
+# Trainersboek
 
-Bootroom (tot versie 1.0 heette het RG Coaching) is een gratis Windows-programma voor jeugd- en amateurvoetbaltrainers. Het heeft vier onderdelen: **Training** (oefeningen tekenen en in een bibliotheek bewaren), **Matchplan** (opstelling, wissels en eerlijke speeltijd, de affiche voor de ouders en je seizoenskalender), **Videoanalyse** (wedstrijden taggen, clips maken en tonen) en **Bord** (een tactisch bord met dia's). Alles werkt op je eigen computer: je hebt geen account nodig en je gegevens verlaten je pc niet.
+Trainersboek (tot versie 2.0 heette het Bootroom, en daarvoor RG Coaching) is een gratis Windows-programma voor jeugd- en amateurvoetbaltrainers. Je maakt er je trainingen, opstellingen en wissels mee, je plant je seizoen en je volgt je spelers op. In het Clubhuis staat wat voor de hele club geldt: het leerplan, de manier van spelen en wie op welk veld traint. Er zit een voorbeeldploeg in, zodat je eerst kan rondkijken. Alles werkt op je eigen computer: je hebt geen account nodig en je gegevens verlaten je pc niet.
 
 Op deze pagina haal je de app op. Het programma zelf en de broncode staan niet hier; zie [Privacy](#privacy).
 
@@ -8,8 +8,8 @@ Op deze pagina haal je de app op. Het programma zelf en de broncode staan niet h
 
 Ga naar de [nieuwste uitgave](https://github.com/RareGoudvis/rg-coaching-releases/releases/latest) en kies onder **Assets** een van de twee bestanden:
 
-- **`Bootroom_<versie>_x64-setup.exe`** is de gewone installer. Dubbelklik, volg de stappen, klaar. Hij installeert alleen voor jouw Windows-gebruiker, dus je hebt geen beheerdersrechten nodig.
-- **`Bootroom_<versie>_x64-portable.zip`** is de versie zonder installatie (er is er een sinds 0.7.0). Pak de zip uit en start `Bootroom.exe`. Je kan de map verplaatsen of op een USB-stick zetten. Je werk staat ook bij de portable niet naast het programma, maar in `Documenten\Bootroom`.
+- **`Trainersboek_<versie>_x64-setup.exe`** is de gewone installer. Dubbelklik, volg de stappen, klaar. Hij installeert alleen voor jouw Windows-gebruiker, dus je hebt geen beheerdersrechten nodig.
+- **`Trainersboek_<versie>_x64-portable.zip`** is de versie zonder installatie (er is er een sinds 0.7.0). Pak de zip uit en start `Trainersboek.exe`. Je kan de map verplaatsen of op een USB-stick zetten. Je werk staat ook bij de portable niet naast het programma, maar in `Documenten\Trainersboek`.
 
 ### Windows waarschuwt voor een onbekende maker
 
@@ -19,9 +19,11 @@ Bij het starten van de installer (of van de portable) kan Windows SmartScreen me
 
 - Windows 10 of 11, 64-bit.
 - Het onderdeel *Microsoft Edge WebView2 Runtime*. Dat zit op elke Windows 11 en op Windows 10 met Edge. Ontbreekt het toch, installeer het dan via Microsoft.
-- Voor Videoanalyse is niets extra nodig: ffmpeg (om clips te maken en lastige videobestanden om te zetten) zit in de app.
+- Voor video is niets extra nodig: ffmpeg (om clips te maken en lastige videobestanden om te zetten) zit in de app.
 
 ## Bijwerken
+
+**Kom je van Bootroom?** Sluit Bootroom en installeer Trainersboek. De installer haalt Bootroom weg en je map verhuist van `Documenten\Bootroom` naar `Documenten\Trainersboek`, met alles erin.
 
 Als er een nieuwere versie is, zegt de app het zelf: bovenaan verschijnt een balkje met een knop die je naar deze pagina brengt. Je downloadt de nieuwe installer en installeert die gewoon over de oude heen. Het balkje is weg te klikken. De app kijkt bij het opstarten en telkens als je terugkomt naar het venster, hoogstens één keer per uur.
 
@@ -31,7 +33,7 @@ Als er een nieuwere versie is, zegt de app het zelf: bovenaan verschijnt een bal
 
 ## Waar staat je werk
 
-Standaard staat alles in `Documenten\Bootroom`. Je oefeningen, tags, leerplannen en coachingswoorden staan daar gedeeld. Sinds 0.9 heeft elke ploeg een eigen map onder `ploegen\<ploeg>\`, met haar wedstrijdplannen, analyses, borden en affiches. Sinds 1.2 staan daar ook de evaluaties (`evaluaties`) en de spelersfoto's (`fotos`). Een ploeg die je verwijdert, gaat naar `ploegen\_prullenbak` en is dus niet weg.
+Standaard staat alles in `Documenten\Trainersboek`. Je trainingen, tags en coachingswoorden staan daar gedeeld, en in de map `club` staat wat voor de hele club geldt. Sinds 0.9 heeft elke ploeg een eigen map onder `ploegen\<ploeg>\`, met haar wedstrijdplannen, analyses, borden en affiches. Sinds 1.2 staan daar ook de evaluaties (`evaluaties`) en de spelersfoto's (`fotos`). Een ploeg die je verwijdert, gaat naar `ploegen\_prullenbak` en is dus niet weg.
 
 De bestanden zijn gewone, leesbare tekstbestanden (JSON). Je kan ze dus altijd terugvinden en kopiëren.
 
@@ -40,23 +42,39 @@ Wil je de bibliotheek ergens anders? Dat kan bij **Instellingen → App → Bibl
 - De app verplaatst niets uit zichzelf. Kopieer je bestaande bibliotheek eerst naar de nieuwe map; kies je een lege map, dan is je bibliotheek daar leeg.
 - Werk je op twee computers tegelijk aan hetzelfde plan, dan zet de synchronisatie er een tweede bestand naast. Vervelend, maar je werk is niet weg.
 
-Een reservekopie maak je door de map `Bootroom` te kopiëren, zeker voor je een grote nieuwe versie installeert. Doe dat bij voorkeur ergens buiten OneDrive.
+### Reservekopie
+
+Sinds 2.0 maakt Trainersboek elke dag dat er iets veranderde vanzelf een kopie, in `Documenten\Trainersboek - reservekopie`. Terugzetten doe je bij **Instellingen → Reservekopie**: de kopie komt in een nieuwe map, en er wordt niets overschreven. Video en clips zitten er niet in. De kopieën staan op dezelfde computer als je werk, dus zet er af en toe een op een usb-stick of in de cloud.
 
 ## Privacy
 
-Bootroom bewaart alles lokaal. Er is geen account, geen telemetrie en geen statistiek over hoe je de app gebruikt.
+Trainersboek bewaart alles lokaal. Er is geen account, geen telemetrie en geen statistiek over hoe je de app gebruikt.
 
-Het enige wat de app via het internet doet, is vragen of er een nieuwere versie is: een gewone, anonieme GET naar `https://api.github.com/repos/RareGoudvis/rg-coaching-releases/releases`. Daarbij verstuurt hij niets over jou: geen versienummer, geen gebruiker, geen gegevens.
+De app gaat voor twee dingen op het internet. Het eerste is vragen of er een nieuwere versie is: een gewone, anonieme GET naar `https://api.github.com/repos/RareGoudvis/rg-coaching-releases/releases`. Daarbij verstuurt hij niets over jou: geen versienummer, geen gebruiker, geen gegevens.
 
-Evaluaties en spelersfoto's (sinds 1.2.0) blijven ook op je eigen computer. Ze gaan alleen naar buiten als jij een rapport of kaart exporteert en doorstuurt.
+Het tweede gebeurt alleen als jij erom vraagt: haal je de matchen van je ploeg op, dan vraagt de app die op bij `voetbalvlaanderen.be`, met het nummer van je ploeg.
 
-**Bootroom Mobile** (sinds 1.1.0) staat op `https://raregoudvis.github.io/bootroom/`. Kies je *Naar gsm…*, dan maakt Bootroom op je eigen computer een link waarin het plan zelf zit, na de `#`. Een browser stuurt dat deel nooit naar een server: de website krijgt geen enkele naam of plan te zien, en wat je op je gsm doet (wissels, doelpunten) blijft op die gsm. In een link staan alleen voornamen.
+Evaluaties, persoonlijke doelen, testen en spelersfoto's blijven ook op je eigen computer. Ze gaan alleen naar buiten als jij een rapport of kaart exporteert en doorstuurt.
+
+**Trainersboek op je gsm** (sinds 1.1.0) staat op `https://raregoudvis.github.io/bootroom/`. Kies je *Naar gsm…*, dan maakt Trainersboek op je eigen computer een link waarin het plan zelf zit, na de `#`. Een browser stuurt dat deel nooit naar een server: de website krijgt geen enkele naam of plan te zien, en wat je op je gsm doet (wissels, doelpunten) blijft op die gsm. In een link staan alleen voornamen.
 
 **Waarom een aparte repo?** De broncode van de app staat in een privérepo. Een app kan de nieuwste versie alleen zonder aanmelding opvragen als de uitgaven publiek staan, dus staan de installers hier, in een aparte publieke repo zonder broncode.
 
 ## Wijzigingen
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
+
+### 2.0.0 — 23 december 2026
+
+Bootroom heet voortaan **Trainersboek**: een nieuwe naam, een nieuw uiterlijk en je hele seizoen op één plek.
+
+- **Nieuw:** een voorbeeldploeg om in rond te kijken, en hulp bij elk scherm.
+- **Nieuw:** *Vandaag* toont wat eraan komt, en *Seizoen* verdeelt je jaar in blokken met doelen. Je matchen haal je op bij Voetbal Vlaanderen.
+- **Nieuw:** het *Clubhuis*, met doelen, een leerplan van U6 tot U21, eigen hoofdstukken, een organigram, jullie manier van spelen en één clubdocument als pdf, ook in het kort voor bestuur en ouders.
+- **Nieuw:** *Terreinen*, een kaart van jullie velden met wie er wanneer traint, ook op papier.
+- **Nieuw:** persoonlijke doelen en testen per speler, als je het aanzet.
+- **Nieuw:** elke dag vanzelf een reservekopie.
+- **Rechtgezet:** een nieuwe training of match bewaart zichzelf, na de match tellen de minuten uit je wisselschema, spelers heten overal hetzelfde, en in pdf's kan je de tekst doorzoeken.
 
 ### 1.3.0 — 12 december 2026
 
